@@ -2,7 +2,7 @@
 
 > Copy of https://www.fuel-prices.eu/research/data/d3-regional-daily/README.md , adapted to the files of this copy (sections "File formats" and "How to cite").
 
-Version 2026-12 · data built 2026-12-18T04:41Z · https://www.fuel-prices.eu/research/
+Version 2026-12.1 · data built 2026-12-24T04:41Z · https://www.fuel-prices.eu/research/
 
 **Version note (2026-11.2):** UK and Romania regional aggregates removed (source licence review, 8 Nov 2026). Their national daily
 statistics remain in D2. Details in the changelog.
@@ -14,10 +14,10 @@ figure rests on very few prices). **Our statistics are CC BY 4.0; the source dat
 
 | | |
 |---|---|
-| Period | 2024-07-03 to 2026-12-17 |
+| Period | 2024-07-03 to 2026-12-23 |
 | Countries | 4 |
 | Regions | 305 |
-| Rows | 255,270 |
+| Rows | 263,121 |
 | Frequency | daily |
 
 ## Regions
@@ -30,7 +30,7 @@ figure rests on very few prices). **Our statistics are CC BY 4.0; the source dat
 | IT | province | 106 | 2026-06-24 | province (sigla) from MIMIT station register |
 
 A region-day is published only with at least **3 stations** (station markets). Greece: the source publishes one average per prefecture (`n` empty).
-Other markets (DK, HR, IS, SI) have no reliable regional key in the feeds and are only in D2. The United Kingdom (nations) and Romania
+Other markets (DK, HR, SI) have no reliable regional key in the feeds and are only in D2. The United Kingdom (nations) and Romania
 (counties) are only in D2 from version 2026-11.2: their regional aggregates were removed from D3 on 8 November 2026 (source licence review).
 Lithuania (municipalities) was removed from D2 and D3 in version 2026-09.9 and withdrawn from fuel-prices.eu on 1 October 2026 (reason in the D2 README).
 
@@ -42,7 +42,7 @@ This repository holds **samples only** (`sample/*.csv`, a few hundred rows of ea
 
 ## How to cite
 
-> fuel-prices.eu (2026). *European fuel prices: EU Weekly Oil Bulletin panel (2005–) and daily national and regional averages* (Version 2026-12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23875812
+> fuel-prices.eu (2026). *European fuel prices: EU Weekly Oil Bulletin panel (2005–) and daily national and regional averages* (Version 2026-12.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23875812
 
 This file describes one table of that record. Please cite the DOI, so that citations are not split between copies.
 

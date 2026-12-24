@@ -5,6 +5,23 @@ This copy contains D1–D3 only. The entries below are the changelog of the sour
 Versions are named `YYYY-MM` (a suffix such as `.1` marks a revision within the month). Within a month, files are rebuilt on schedule (D1 weekly, D2/D3 daily, D4 monthly); the version changes when
 the method or the coverage changes. Every change of method is listed here.
 
+## 2026-12.1 — Iceland withdrawn; October station files published (22 December 2026)
+
+- **Iceland (D2) withdrawn.** The source publishes no licence and the Icelandic live pages of fuel-prices.eu were closed on 15 December 2026.
+  The Icelandic rows (2 June 2025 – 15 December 2026) are no longer in D2. No other market changed.
+- **D4: October 2026 is now published for France, Italy, Spain and Croatia.** The monthly build of 2 November stopped on a false alarm: the
+  freshness check counted 48 hours in UTC across the change to winter time (25 October) and rejected 12 Spanish rows. It now uses the same local
+  clock as the snapshot. Rows outside the threshold are left out and counted instead of stopping the whole month.
+- **D4: the file of the current month is marked as partial** in the manifest and on /research/. The first files of December held 1 December only.
+- **Citation:** the READMEs and `CITATION.cff` now cite the current files through https://www.fuel-prices.eu/research/ with their version, as the page
+  does. The Zenodo DOI is for the archived snapshots (latest: version 2026-11, 2 November 2026).
+- **Notes added:** petrol at exactly 1.990 EUR/L in France (a real price cap), suspect prices left out of D2 and D4, and the country code of the
+  United Kingdom (`UK` in D1, `GB` in D2).
+
+## 2026-12 — monthly version (1 December 2026)
+
+- New month, same method and coverage as 2026-11.3.
+
 ## 2026-11.3 — source terms of the United Kingdom corrected (9 November 2026)
 
 - **United Kingdom (D2): `source_terms` no longer names an open licence.** It now says: "Source: Fuel Finder (Department for Energy
@@ -291,6 +308,7 @@ the method or the coverage changes. Every change of method is listed here.
 
 ### Known gaps
 
+- Days without data inside the period of each station market: DK 2026-08-22; ES 2026-08-22; FR 2026-06-07, 2026-06-08, 2026-06-11, 2026-06-14, 2026-06-15, 2026-06-21, 2026-11-25; GB 2026-08-22; RO 2026-05-23, 2026-10-30.
 - Station-level daily snapshots cover the whole national network only from: AT 2026-07-27, DK 2026-07-10, ES 2026-06-26, FR 2026-06-06, GB 2026-06-26, HR 2026-08-05, IS 2025-06-02, IT 2026-06-26, LT 2026-04-09, RO 2026-05-21, SI 2026-08-05. Earlier isolated records are not published.
 - Regional statistics for France, Italy and Spain start later than the national ones (ES 2026-06-26, FR 2026-06-06, IT 2026-06-24), because older snapshots refer to station
   identifiers that the feeds have since replaced.

@@ -7,7 +7,7 @@ Attribution
   The changes made by fuel-prices.eu are listed in README-d1.md.
 - D2 and D3: statistics computed by fuel-prices.eu, CC BY 4.0. The underlying national source data keep their own terms,
   stated on every row in the column source_terms and in README-d2.md.
-- Denmark, Iceland, Romania, Slovenia and United Kingdom rows of D2: the sources publish no licence; these rows are aggregates computed
+- Denmark, Romania, Slovenia and United Kingdom rows of D2: the sources publish no licence; these rows are aggregates computed
   by fuel-prices.eu (mean, median, p10, p90, number of stations); no station-level prices are republished.
   United Kingdom: "Source: Fuel Finder (Department for Energy Security and Net Zero). No open licence is published for this source;
   fuel-prices.eu does not grant a licence for these data."

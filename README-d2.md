@@ -2,17 +2,17 @@
 
 > Copy of https://www.fuel-prices.eu/research/data/d2-national-daily/README.md , adapted to the files of this copy (sections "File formats" and "How to cite").
 
-Version 2026-12 · data built 2026-12-18T04:41Z · https://www.fuel-prices.eu/research/
+Version 2026-12.1 · data built 2026-12-24T04:41Z · https://www.fuel-prices.eu/research/
 
 Daily statistics per market and fuel, computed by fuel-prices.eu from the official or statutory national fuel-price feeds it collects
 as often as each national feed updates, from every 30 minutes to once a day. **Our statistics are CC BY 4.0. The underlying source data keep their own terms** (column `source_terms`).
 
 | | |
 |---|---|
-| Period | 2024-07-03 to 2026-12-18 (each market starts on its own date, see table below) |
-| Markets | 10 |
-| Rows | 7,252 |
-| Stations | 55,526 distinct stations with at least one price on the latest full-coverage day of each of the 9 station feeds (17 December 2026: DK, ES, FR, GB, HR, SI; 15 December 2026: IS; 16 December 2026: IT; 18 December 2026: RO) |
+| Period | 2024-07-03 to 2026-12-24 (each market starts on its own date, see table below) |
+| Markets | 9 |
+| Rows | 7,034 |
+| Stations | 55,286 distinct stations with at least one price on the latest full-coverage day of each of the 8 station feeds (23 December 2026: DK, ES, FR, GB, HR, SI; 22 December 2026: IT; 24 December 2026: RO) |
 | Frequency | daily |
 | Licence | fuel-prices.eu statistics: CC BY 4.0. Source data: see `source_terms` |
 
@@ -20,23 +20,22 @@ as often as each national feed updates, from every 30 minutes to once a day. **O
 
 | code | market | first day in the file | last day | days in the file | national coverage from | basis | source | source terms |
 |---|---|---|---|---|---|---|---|---|
-| DK | Denmark | 2026-07-10 | 2026-12-17 | 160 | 2026-07-10 | stations | Per-station price APIs of the fuel brands (BEK 1351/2025 §16a) | No licence published by the source; aggregates computed by fuel-prices.eu (mean, median, p10, p90, number of stations); no station-level prices republished |
-| ES | Spain | 2026-06-26 | 2026-12-17 | 174 | 2026-06-26 | stations | Geoportal de Hidrocarburos, MITECO | Reuse conditions of Royal Decree 1495/2011 (credit the source and give the date of the last update) |
-| FR | France | 2026-06-06 | 2026-12-17 | 188 | 2026-06-06 | stations | prix-carburants.gouv.fr | Licence Ouverte 2.0 (Etalab) |
-| GB | United Kingdom | 2026-06-26 | 2026-12-17 | 174 | 2026-06-26 | stations | UK Fuel Finder open data scheme (Department for Energy Security and Net Zero) | Source: Fuel Finder (Department for Energy Security and Net Zero). No open licence is published for this source; fuel-prices.eu does not grant a licence for these data. |
-| GR | Greece | 2024-07-03 | 2026-12-16 | 228 | 2024-07-03 | prefecture averages published by the source | Fuel Price Observatory, Ministry of Development (prefecture averages) | CC BY 4.0 (Ministry of Economy and Development, Fuel Price Observatory fuelprices.gr, as licensed on data.gov.gr: https://data.gov.gr/dataset/parathrhthrio-timwn-ygrwn-kaysimwn) |
-| HR | Croatia | 2026-08-05 | 2026-12-17 | 135 | 2026-08-05 | stations | Ministry of Economy (MINGO), mzoe-gor.hr | Open data of the Ministry of Economy (MINGO), attribution required |
-| IS | Iceland | 2025-06-02 | 2026-12-15 | 229 | 2025-06-02 | stations | Gasvaktin (gasvaktin.is) | No licence published by the source; aggregates computed by fuel-prices.eu (mean, median, p10, p90, number of stations); no station-level prices republished |
-| IT | Italy | 2026-06-24 | 2026-12-16 | 176 | 2026-06-26 | stations | Osservaprezzi Carburanti, MIMIT | Italian Open Data License 2.0 (IODL 2.0) |
-| RO | Romania | 2026-05-21 | 2026-12-18 | 210 | 2026-05-21 | stations | Monitorul Prețurilor Carburanților (Consiliul Concurenței) | No licence published by the source; aggregates computed by fuel-prices.eu (mean, median, p10, p90, number of stations); no station-level prices republished |
-| SI | Slovenia | 2026-08-05 | 2026-12-17 | 135 | 2026-08-05 | stations | goriva.si (Ministry of Economy) | No licence published by the source; aggregates computed by fuel-prices.eu (mean, median, p10, p90, number of stations); no station-level prices republished |
+| DK | Denmark | 2026-07-10 | 2026-12-23 | 166 | 2026-07-10 | stations | Per-station price APIs of the fuel brands (BEK 1351/2025 §16a) | No licence published by the source; aggregates computed by fuel-prices.eu (mean, median, p10, p90, number of stations); no station-level prices republished |
+| ES | Spain | 2026-06-26 | 2026-12-23 | 180 | 2026-06-26 | stations | Geoportal de Hidrocarburos, MITECO | Reuse conditions of Royal Decree 1495/2011 (credit the source and give the date of the last update) |
+| FR | France | 2026-06-06 | 2026-12-23 | 194 | 2026-06-06 | stations | prix-carburants.gouv.fr | Licence Ouverte 2.0 (Etalab) |
+| GB | United Kingdom | 2026-06-26 | 2026-12-23 | 180 | 2026-06-26 | stations | UK Fuel Finder open data scheme (Department for Energy Security and Net Zero) | Source: Fuel Finder (Department for Energy Security and Net Zero). No open licence is published for this source; fuel-prices.eu does not grant a licence for these data. |
+| GR | Greece | 2024-07-03 | 2026-12-22 | 232 | 2024-07-03 | prefecture averages published by the source | Fuel Price Observatory, Ministry of Development (prefecture averages) | CC BY 4.0 (Ministry of Economy and Development, Fuel Price Observatory fuelprices.gr, as licensed on data.gov.gr: https://data.gov.gr/dataset/parathrhthrio-timwn-ygrwn-kaysimwn) |
+| HR | Croatia | 2026-08-05 | 2026-12-23 | 141 | 2026-08-05 | stations | Ministry of Economy (MINGO), mzoe-gor.hr | Open data of the Ministry of Economy (MINGO), attribution required |
+| IT | Italy | 2026-06-24 | 2026-12-22 | 182 | 2026-06-26 | stations | Osservaprezzi Carburanti, MIMIT | Italian Open Data License 2.0 (IODL 2.0) |
+| RO | Romania | 2026-05-21 | 2026-12-24 | 216 | 2026-05-21 | stations | Monitorul Prețurilor Carburanților (Consiliul Concurenței) | No licence published by the source; aggregates computed by fuel-prices.eu (mean, median, p10, p90, number of stations); no station-level prices republished |
+| SI | Slovenia | 2026-08-05 | 2026-12-23 | 141 | 2026-08-05 | stations | goriva.si (Ministry of Economy) | No licence published by the source; aggregates computed by fuel-prices.eu (mean, median, p10, p90, number of stations); no station-level prices republished |
 
 **First day, last day and days** are counted on the same set: every day published in the file, including days flagged `low_coverage`, so `days` ≤ last − first + 1 (a smaller number means days without data). **National coverage from** = the first day without the `low_coverage` flag (the rule is under *Method → Partial days*). /press/ (records) uses these D2 flags directly (and the same rule for Portugal and Andorra); /news/ applies the same rule to its own daily series, which for some markets begins later than D2 (France: D2 from 6 June 2026, /news/ from 26 June 2026, because the /news/ series starts on 25 June 2026 and that day is partial).
 **Excluded:** Portugal and Andorra (the Portuguese source forbids commercial use; the Andorran source reserves all rights). Germany is not part of the live-feed datasets.
 **Withdrawn from fuel-prices.eu (1 October 2026):** the live data of Portugal, Andorra, Türkiye, Lithuania and Moldova — and, the same day, of Serbia, North Macedonia, Montenegro and Bosnia and Herzegovina (prices read from third-party aggregators) — are no longer published anywhere on the site, because the terms of their sources do not allow republication. Portugal and Lithuania remain in D1 (EU Weekly Oil Bulletin, CC BY 4.0). Their D2/D3 rows were also removed from the earlier versions kept in the history of the Hugging Face and GitHub copies (1 October 2026).
 **Withdrawn from fuel-prices.eu (7 November 2026):** the live data of Austria (E-Control Spritpreisrechner). E-Control states that the data of the Spritpreisrechner may not be used by third parties (apps, websites, analyses) and are published only on its own website, so they are no longer published anywhere on the site and are not in D2 from version 2026-11.1. Austria remains in D1 (EU Weekly Oil Bulletin, CC BY 4.0).
+**Withdrawn from fuel-prices.eu (15 December 2026):** the live data of Iceland (gasvaktin). The source publishes no licence and the live pages were closed; the Icelandic rows (2 June 2025 – 15 December 2026) are not in D2 from version 2026-12.1. The live pages of Australia, never published in these files, were closed the same day.
 **Excluded pending licence review** (not in the files, but still shown on the live pages of fuel-prices.eu). They may return in a later version once the terms of their sources are verified:
-- Australia (since version 2026-09.5): state schemes under different terms (NSW share-alike, VIC API terms).
 - Sweden (since version 2026-09.5): list prices of private fuel chains, no licence.
 
 ## Columns
@@ -70,14 +69,15 @@ as often as each national feed updates, from every 30 minutes to once a day. **O
   **consumption-weighted** averages.
 - **Time of the snapshot and time zone.** `date` is a calendar day in Bucharest time (Europe/Bucharest, UTC+2 in winter, UTC+3 in summer).
   Station feeds are snapshotted once a day at these times, Bucharest time: France 09:35, United Kingdom 09:40, Spain 09:43,
-  Denmark 09:49, Iceland 09:50, Croatia 09:58, Slovenia 10:00. Italy: the day of the
+  Denmark 09:49, Croatia 09:58, Slovenia 10:00. Italy: the day of the
   MIMIT daily file, i.e. the prices in force at about 08:00 that day, which MIMIT publishes the next morning; we snapshot the file after
   reading it (07:40, 10:40 and 13:40 Bucharest time) and date the row with the file's own date (since version 2026-09.7; before, the row
   dated D held the file of D−2, see the changelog). Romania: the last price
   read on that day (the feed is read every 2 hours). Greece: the day of the bulletin published by the source.
-- **Daily snapshot.** Each day we keep, for every station and fuel, the price the source lists as current. Station feeds are stored in EUR at the ECB rate of the collection day (GB, DK, IS); national-currency values for those markets are reconstructed with the ECB rate of the day (differences of ±0.001 are rounding). Romania is stored in national currency and converted to EUR.
+- **Daily snapshot.** Each day we keep, for every station and fuel, the price the source lists as current. Station feeds are stored in EUR at the ECB rate of the collection day (GB, DK); national-currency values for those markets are reconstructed with the ECB rate of the day (differences of ±0.001 are rounding). Romania is stored in national currency and converted to EUR.
 - **Freshness.** A station price counts on a day only if fuel-prices.eu read it from the source feed in the 48 hours before that day's snapshot (France 6 hours from 24 September 2026, United Kingdom 168 hours). A station that leaves a feed therefore drops out of the statistics within that window; until version 2026-09.3 its last price was carried forward day after day, which pulled averages and the 10th percentile down in France, Italy, Spain and Austria (see the changelog). The live pages of fuel-prices.eu additionally drop prices whose source timestamp is older than 7 days, so their averages can still differ from this file by a few cents. Use `share_changed_7d` to judge how recently stations changed their prices.
-- **Cleaning.** Prices ≤ 0 and prices outside 0.5×–2× of the day's median (market, fuel) are removed and counted in `n_excluded`. Duplicates cannot occur: the snapshot keeps one price per station, fuel and day.
+- **Cleaning.** Prices ≤ 0 and prices outside 0.5×–2× of the day's median (market, fuel) are removed and counted in `n_excluded`. Duplicates cannot occur: the snapshot keeps one price per station, fuel and day. Prices that the site's plausibility checks currently hold as suspect are left out too and counted in `n_excluded`; that list is read when the file is built, so for a few fuels (mostly premium petrol) D2 and D4 can differ by a few stations.
+- **France, petrol at exactly 1.990 EUR/L.** These are real prices, not placeholders: TotalEnergies capped petrol at 1.99 EUR/L in its French stations during 2026. The cap shows as a spike at 1.990 and often sets the 10th percentile; keep it in mind when you study dispersion.
 - **Coverage.** A day is published only if `n` reaches 25% of the market's usual number of stations (median of the last 60 days); earlier isolated records (1–5 stations) are not national statistics and are left out. Missing days are simply absent (no interpolation).
 - **Partial days (`flag = low_coverage`, since version 2026-09.6).** For each station market and fuel, the reference of a day is the median of `n` over the days with data within 30 calendar days before and after it (the day included); with fewer than 10 such days, the median of `n` over the last 60 days of the series. A day is partial when `n` is below **80%** of its reference. Why: on complete days `n` moves by less than 1–2% from one day to the next (France ±0.03%, Italy ±0.1%), while partial days sit at 25–60%; a local median follows a lasting change in the size of a feed (United Kingdom: about 3,900 stations until 6 September 2026, about 8,000 from 7 September) without flagging it, and stays dominated by complete days next to a cluster of partial days (France, 9–25 June 2026). The same rule marks the days left out of the /news/ series and of the /press/ records; before 2026-09.6 D2 flagged only days below 50% and /news/ dropped days below 60%, so partial days such as France 25 June and Italy 25 June 2026 (52% and 58%) were counted.
 - **Percentiles** are linear-interpolated (pandas `quantile`, method `linear`).
@@ -91,8 +91,7 @@ as often as each national feed updates, from every 30 minutes to once a day. **O
   republished (since version 2026-11.3; see the changelog).
 - **Greece** (Fuel Price Observatory, Ministry of Economy and Development; CC BY 4.0 as licensed on data.gov.gr): credit the source named in `source`.
 - France, Italy, Spain and Croatia: credit the source named in `source` (Spain: also the date of the last update, which is the `date` column).
-- Denmark, Iceland, Romania and Slovenia: the sources publish no licence (Iceland: the prices are collected by the gasvaktin project
-  from the fuel companies' websites; gasvaktin's MIT License covers its code, not the prices). The files hold only aggregates computed by
+- Denmark, Romania and Slovenia: the sources publish no licence. The files hold only aggregates computed by
   fuel-prices.eu (mean, median, p10, p90, number of stations); no station-level prices are republished.
 - All sources and their terms, with the date we checked them: `source_terms` and the table above.
 
@@ -102,7 +101,7 @@ This repository holds **samples only** (`sample/*.csv`, a few hundred rows of ea
 
 ## How to cite
 
-> fuel-prices.eu (2026). *European fuel prices: EU Weekly Oil Bulletin panel (2005–) and daily national and regional averages* (Version 2026-12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23875812
+> fuel-prices.eu (2026). *European fuel prices: EU Weekly Oil Bulletin panel (2005–) and daily national and regional averages* (Version 2026-12.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23875812
 
 This file describes one table of that record. Please cite the DOI, so that citations are not split between copies.
 
