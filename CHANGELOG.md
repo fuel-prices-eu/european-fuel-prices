@@ -5,6 +5,15 @@ This copy contains D1–D3 only. The entries below are the changelog of the sour
 Versions are named `YYYY-MM` (a suffix such as `.1` marks a revision within the month). Within a month, files are rebuilt on schedule (D1 weekly, D2/D3 daily, D4 monthly); the version changes when
 the method or the coverage changes. Every change of method is listed here.
 
+## 2026-12.2 — D1 pre-tax, tax-share and HICP inflation-adjusted companion panel (25 December 2026)
+
+- **New companion file in D1: `fp-d1-eu-weekly-pretax-real.zip` / `.csv.gz` / `.parquet`** (29,714 rows, same country-week keys as `fp-d1-eu-weekly-panel`).
+  Adds net-of-tax prices from the European Commission Weekly Oil Bulletin (`Prices wo taxes` sheet, checked cell by cell at build time),
+  total tax wedge (EUR/L and % share of pump price), Eurostat monthly HICP all-items index (`prc_hicp_minr`, 2015 = 100), and inflation-adjusted
+  real pump and pre-tax EUR/L prices in constant 2026-11 euros (computed strictly for euro-area and euro-pegged periods, with no extrapolation
+  after the latest published Eurostat HICP month).
+- **Zero breaking changes:** `fp-d1-eu-weekly-panel` and `fp-d1-eu-weighted-average` (and D2–D4) keep their exact filenames, columns and values.
+
 ## 2026-12.1 — Iceland withdrawn; October station files published (22 December 2026)
 
 - **Iceland (D2) withdrawn.** The source publishes no licence and the Icelandic live pages of fuel-prices.eu were closed on 15 December 2026.

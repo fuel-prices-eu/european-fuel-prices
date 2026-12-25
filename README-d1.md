@@ -2,7 +2,7 @@
 
 > Copy of https://www.fuel-prices.eu/research/data/d1-eu-weekly-bulletin/README.md , adapted to the files of this copy (sections "File formats" and "How to cite").
 
-Version 2026-12.1 · data built 2026-12-24T19:00Z · https://www.fuel-prices.eu/research/
+Version 2026-12.2 · data built 2026-12-25T12:00Z · https://www.fuel-prices.eu/research/
 
 National average consumer prices of Euro-super 95 petrol and automotive diesel, **all taxes included**, as reported every week
 by each EU member state to the European Commission (DG ENER) in the Weekly Oil Bulletin, compiled into one panel by fuel-prices.eu.
@@ -20,8 +20,9 @@ a single difference stops the build. Weeks the Commission revises after publicat
 
 ## Files
 
-- `fp-d1-eu-weekly-panel.zip` / `.csv.gz` / `.parquet` (on the site; samples in `sample/`) — one row per country and week.
+- `fp-d1-eu-weekly-panel.zip` / `.csv.gz` / `.parquet` (on the site; samples in `sample/`) — one row per country and week (all taxes included).
 - `fp-d1-eu-weighted-average.zip` / `.csv.gz` / `.parquet` (on the site; samples in `sample/`) — the Commission's own consumption-weighted averages for the EU27 and the euro area (2005-01-03 to 2026-12-21, 2,196 rows).
+- `fp-d1-eu-weekly-pretax-real.zip` / `.csv.gz` / `.parquet` (on the site; samples in `sample/`) — companion panel (29,714 rows, same country-week keys): net-of-tax prices (`Prices wo taxes`), total tax wedge (EUR/L and % of pump price), Eurostat HICP (`prc_hicp_minr`, 2015=100), and inflation-adjusted real EUR/L prices in constant 2026-11 euros.
 
 ## Columns — `fp-d1-eu-weekly-panel`
 
@@ -46,6 +47,22 @@ a single difference stops the build. Weeks the Commission revises after publicat
 | week | bulletin price date |
 | euro95_eur_l, diesel_eur_l | Commission weighted average, EUR per litre, all taxes (the bulletin publishes EUR per 1000 L; divided by 1000) |
 
+## Columns — `fp-d1-eu-weekly-pretax-real`
+
+| column | type | meaning |
+|---|---|---|
+| country_code, country_name, week, in_eu, currency | — | identical keys and ordering as `fp-d1-eu-weekly-panel` (join directly on `country_code` + `week`) |
+| euro95_eur_l, diesel_eur_l | number | pump price, all taxes included, EUR per litre (identical to `fp-d1-eu-weekly-panel`) |
+| euro95_pretax_eur_l, diesel_pretax_eur_l | number | consumer price **excluding duties and taxes**, EUR per litre, from the Commission's `Prices wo taxes` sheet (EUR/1000 L ÷ 1000, rounded half-up to 3 decimals) |
+| euro95_tax_eur_l, diesel_tax_eur_l | number | total duties + VAT, EUR per litre = `(with_tax - wo_tax)` computed from unrounded Commission values, rounded half-up once to 3 decimals |
+| euro95_tax_share_pct, diesel_tax_share_pct | number | total tax share as % of pump price = `100 × (with_tax - wo_tax) / with_tax`, rounded half-up to 1 decimal |
+| hicp_index | number | Eurostat monthly HICP all-items index (`prc_hicp_minr`, 2015 = 100; geo `EL` for Greece) for the calendar month of `week`. Populated for all 27 EU countries up to `hicp_base_month`; empty for the United Kingdom (not published by Eurostat) and for weeks after the latest published Eurostat HICP month (2026-11) |
+| hicp_base_month | text | constant-price reference month (`YYYY-MM`, currently `2026-11`) used for the real EUR columns; empty on rows where real EUR prices are not computed |
+| euro95_real_eur_l, diesel_real_eur_l | number | inflation-adjusted pump price in constant `2026-11` EUR per litre = unrounded EUR/L × `HICP(hicp_base_month) / HICP(month)` |
+| euro95_pretax_real_eur_l, diesel_pretax_real_eur_l | number | inflation-adjusted pre-tax price in constant `2026-11` EUR per litre (same HICP factor) |
+
+**Currency purity and no inflation extrapolation (`fp-d1-eu-weekly-pretax-real`).** Because national HICP measures inflation in domestic currency, deflating a EUR series with national HICP is valid only while a country used the euro or maintained a euro peg (ERM II / currency board): all EU27 from 2005 except Cyprus and Malta (from 2 May 2005), Slovakia (from 5 January 2009), and Croatia (from 13 July 2020). Real EUR columns are intentionally left empty for floating-currency countries (`CZ`, `HU`, `PL`, `RO`, `SE`), pre-peg weeks, the United Kingdom, and weeks after `2026-11` (no silent extrapolation). Because `hicp_index` is published for all 27 EU countries, researchers who need constant national-currency series for `CZ`, `HU`, `PL`, `RO`, or `SE` can deflate `euro95_local_l` / `diesel_local_l` from `fp-d1-eu-weekly-panel` directly. Eurostat HICP data (`prc_hicp_minr`) are reused under Eurostat's standard CC BY 4.0 policy (Commission Decision 2011/833/EU, https://ec.europa.eu/eurostat/help/copyright-notice).
+
 ## Changes made by fuel-prices.eu (CC BY 4.0 requires us to indicate them)
 
 - Weeks for which the Commission file has no price for a country are **not in the file** (no row; for example Croatia before 2013, Bulgaria and Romania before 2008, the United Kingdom after 2020). Where one of the two fuels is missing in a week, that cell is **empty, never 0**.
@@ -63,7 +80,7 @@ This repository holds **samples only** (`sample/*.csv`, a few hundred rows of ea
 
 ## How to cite
 
-> fuel-prices.eu (2026). *European fuel prices: EU Weekly Oil Bulletin panel (2005–) and daily national and regional averages* (Version 2026-12.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23875812
+> fuel-prices.eu (2026). *European fuel prices: EU Weekly Oil Bulletin panel (2005–) and daily national and regional averages* (Version 2026-12.2) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23875812
 
 This file describes one table of that record. Please cite the DOI, so that citations are not split between copies.
 
