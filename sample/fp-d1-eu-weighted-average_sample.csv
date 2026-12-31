@@ -1,5 +1,4 @@
 scope,week,euro95_eur_l,diesel_eur_l
-EURO_AREA,2025-12-29,1.63924,1.54595
 EURO_AREA,2026-01-05,1.65521,1.56886
 EURO_AREA,2026-01-12,1.65304,1.5775
 EURO_AREA,2026-01-19,1.66252,1.58883
@@ -50,8 +49,8 @@ EURO_AREA,2026-11-23,1.85375,2.05519
 EURO_AREA,2026-11-30,1.82107,2.01065
 EURO_AREA,2026-12-07,1.81909,1.99673
 EURO_AREA,2026-12-14,1.8017,1.95652
-EURO_AREA,2026-12-21,1.79662,1.92529
-EU27,2025-12-29,1.58576,1.52179
+EURO_AREA,2026-12-21,1.7933,1.92429
+EURO_AREA,2026-12-28,1.80083,1.92585
 EU27,2026-01-05,1.60455,1.54489
 EU27,2026-01-12,1.60466,1.5529
 EU27,2026-01-19,1.6113,1.5621
@@ -103,7 +102,8 @@ EU27,2026-11-30,1.7454,1.95487
 EU27,2026-12-07,1.75423,1.94807
 EU27,2026-12-14,1.73745,1.90131
 EU27,2026-12-21,1.73212,1.87629
-# SAMPLE of 104 of 2196 rows; full file: https://www.fuel-prices.eu/research/data/d1-eu-weekly-bulletin/fp-d1-eu-weighted-average.zip
+EU27,2026-12-28,1.73484,1.8779
+# SAMPLE of 104 of 2198 rows; full file: https://www.fuel-prices.eu/research/data/d1-eu-weekly-bulletin/fp-d1-eu-weighted-average.zip
 # Source: fuel-prices.eu (https://www.fuel-prices.eu/research/)
 # Consumption-weighted averages published by the European Commission in the Weekly Oil Bulletin (CC BY 4.0); EUR per litre, all taxes.
-# Version 2026-12.2, built 2026-12-25T12:00Z.
+# Version 2026-12.2, built 2026-12-31T19:00Z.

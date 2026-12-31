@@ -7,7 +7,7 @@ the method or the coverage changes. Every change of method is listed here.
 
 ## 2026-12.2 — D1 pre-tax, tax-share and HICP inflation-adjusted companion panel (25 December 2026)
 
-- **New companion file in D1: `fp-d1-eu-weekly-pretax-real.zip` / `.csv.gz` / `.parquet`** (29,714 rows, same country-week keys as `fp-d1-eu-weekly-panel`).
+- **New companion file in D1: `fp-d1-eu-weekly-pretax-real.zip` / `.csv.gz` / `.parquet`** (29,741 rows, same country-week keys as `fp-d1-eu-weekly-panel`).
   Adds net-of-tax prices from the European Commission Weekly Oil Bulletin (`Prices wo taxes` sheet, checked cell by cell at build time),
   total tax wedge (EUR/L and % share of pump price), Eurostat monthly HICP all-items index (`prc_hicp_minr`, 2015 = 100), and inflation-adjusted
   real pump and pre-tax EUR/L prices in constant 2026-11 euros (computed strictly for euro-area and euro-pegged periods, with no extrapolation
